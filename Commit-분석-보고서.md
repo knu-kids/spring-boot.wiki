@@ -15,6 +15,8 @@
 3.
 ![https://user-images.githubusercontent.com/31262915/29606194-825982c6-8828-11e7-88fa-a9ed8c6bf0c4.PNG](https://user-images.githubusercontent.com/31262915/29606194-825982c6-8828-11e7-88fa-a9ed8c6bf0c4.PNG)
 
-이 커밋은 HttpStatus에 대한 참조 제거하였습니다.
-이 class가 Jersey만 사용되었기 때문에(즉, "spring-web"이 classpath 안에 존재하지 않기 때문데)"spring-web"에 있는 한 class의 import를 제거하였습니다.
+- 사용 X : "spring-web"이 classpath 안에 존재하지 않기 때문에 HttpStatus에 대한 참조가 필요 X
+
+- 수정 : import 된 springframework를 제거하였습니다.
+
 
