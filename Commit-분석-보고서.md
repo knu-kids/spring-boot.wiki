@@ -2,7 +2,7 @@
 ![](https://user-images.githubusercontent.com/23037916/29605646-a7d554f0-8826-11e7-8fdb-f7fb582c2d5f.jpg)
 org.springframework.util.FileSystemUtils 클래스가 더 이상 사용되지 않아 java.nio.file.FileVisitOption, Files, Path와 java.util.Comparator 클래스를 이용하도록 수정
 2.
-
+![https://user-images.githubusercontent.com/22855079/29605941-a10b4f2a-8827-11e7-9ef1-798d8d5b0d4c.jpeg](https://user-images.githubusercontent.com/22855079/29605941-a10b4f2a-8827-11e7-9ef1-798d8d5b0d4c.jpeg)
 
 이 커밋은 PooledConnectionFactory의 지원을 확장하여
 제 3 자 객체를 바인딩하는 것이 더 이상 필요하지 않습니다. 모든 제 3 자
