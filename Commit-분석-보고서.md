@@ -1,8 +1,8 @@
 ### 1
 ![](https://user-images.githubusercontent.com/23037916/29605646-a7d554f0-8826-11e7-8fdb-f7fb582c2d5f.jpg)
-- 사용 X : org.springframework.util.FileSystemUtils클래스
+- 사용 X : org.springframework.util.FileSystemUtils 클래스가 더 이상 사용되지 않는 클래스가 되어 삭제
 
-- 수정 : java.nio.file.FileVisitOption, Files, Path와 java.util.Comparator 클래스를 이용
+- 수정 : java.nio.file.FileVisitOption, Files, Path와 java.util.Comparator 클래스로 대체
 
 ### 2
 
