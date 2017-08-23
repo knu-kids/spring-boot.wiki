@@ -1,8 +1,8 @@
-1.
+### 1
 ![](https://user-images.githubusercontent.com/23037916/29605646-a7d554f0-8826-11e7-8fdb-f7fb582c2d5f.jpg)
 org.springframework.util.FileSystemUtils 클래스가 더 이상 사용되지 않아 java.nio.file.FileVisitOption, Files, Path와 java.util.Comparator 클래스를 이용하도록 수정
 
-2.
+### 2
 
 ![https://user-images.githubusercontent.com/22855079/29605941-a10b4f2a-8827-11e7-9ef1-798d8d5b0d4c.jpeg](https://user-images.githubusercontent.com/22855079/29605941-a10b4f2a-8827-11e7-9ef1-798d8d5b0d4c.jpeg)
 
