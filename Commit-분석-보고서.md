@@ -8,6 +8,8 @@
 
 ![https://user-images.githubusercontent.com/22855079/29605941-a10b4f2a-8827-11e7-9ef1-798d8d5b0d4c.jpeg](https://user-images.githubusercontent.com/22855079/29605941-a10b4f2a-8827-11e7-9ef1-798d8d5b0d4c.jpeg)
 
+- 문제 : '연결 팩토리'와 `properties` 속성이 노출
+
 - 사용 X : PooledConnectionFactory의 지원을 확장하였기 때문에 제 3자 객체를 바인딩하는 것이 필요 X
 
 - 수정 : 모든 제 3 자 속성은 이제 명시 적 지원을 위해 더 이상 사용되지 않습니다.
