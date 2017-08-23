@@ -1,2 +1,15 @@
+1.
 ![](https://user-images.githubusercontent.com/23037916/29605646-a7d554f0-8826-11e7-8fdb-f7fb582c2d5f.jpg)
 org.springframework.util.FileSystemUtils 클래스가 더 이상 사용되지 않아 java.nio.file.FileVisitOption, Files, Path와 java.util.Comparator 클래스를 이용하도록 수정
+2.
+
+
+이 커밋은 PooledConnectionFactory의 지원을 확장하여
+제 3 자 객체를 바인딩하는 것이 더 이상 필요하지 않습니다. 모든 제 3 자
+속성은 이제 명시 적 지원을 위해 더 이상 사용되지 않습니다.
+
+이 변경의 주된 이유는 '연결 팩토리'와
+`properties` 속성이 노출되었습니다. 전자는
+`ConnectionFactory`와 키로 이해가되지 않습니다. 후자는
+각 호출시 기본 ActiveMQConnectionFactory를 다시 빌드
+기존 설정을 재사용하지 않아도됩니다.
