@@ -16,3 +16,8 @@ org.springframework.util.FileSystemUtils 클래스가 더 이상 사용되지 �
 `ConnectionFactory`와 키로 이해가되지 않습니다. 후자는
 각 호출시 기본 ActiveMQConnectionFactory를 다시 빌드
 기존 설정을 재사용하지 않아도됩니다.
+
+3.
+
+이 커밋은 HttpStatus에 대한 참조 제거하였습니다.
+이 class가 Jersey만 사용되었기 때문에(즉, "spring-web"이 classpath 안에 존재하지 않기 때문데)"spring-web"에 있는 한 class의 import를 제거하였습니다.
