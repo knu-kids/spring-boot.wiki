@@ -35,7 +35,7 @@ bootJar {
 ![default](https://user-images.githubusercontent.com/31262915/29647057-fe524bbc-88c1-11e7-9db9-9654fc5cac23.JPG)
 
 
-##spring-boot-features.adoc
+### spring-boot-features.adoc
 
 - spring-boot-docs/src/main/asciidoc/spring-boot-features.adoc
 
@@ -45,9 +45,9 @@ bootJar {
 `org.springframework.boot.autoconfigure.logging.AutoConfigurationReportLoggingInitializer`.
 ```
 
-##spring.factories
+### spring.factories
 
--spring-boot-autoconfigure/src/main/resources/META-INF/spring.factories
+- spring-boot-autoconfigure/src/main/resources/META-INF/spring.factories
 
 "AutoconfigurationReportLoggingInitializer"
 
@@ -59,7 +59,9 @@ org.springframework.boot.autoconfigure.logging.AutoConfigurationReportLoggingIni
 org.springframework.boot.autoconfigure.condition.ConditionEvaluationReportAutoConfigurationImportListener
 ```
 
-##AutoConfigurationReportLoggingInitializer.java
+### AutoConfigurationReportLoggingInitializer.java
+
+- spring-boot-autoconfigure/src/main/java/org/springframework/boot/autoconfigure/logging/AutoConfigurationReportLoggingInitializer.java
 
 "AutoconfigurationReportLoggingInitializer"
 
@@ -204,7 +206,7 @@ this.report = ConditionEvaluationReport
 					.get(this.applicationContext.getBeanFactory());
 ```
 
-##AutoConfigurationReportLoggingInitializerTests.java
+### AutoConfigurationReportLoggingInitializerTests.java
 
 - spring-boot-autoconfigure/src/test/java/org/springframework/boot/autoconfigure/logging/AutoConfigurationReportLoggingInitializerTests.java
 
