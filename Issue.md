@@ -28,6 +28,7 @@ bootJar {
 }
 // end::launch-script-properties[]
 ```
+![https://user-images.githubusercontent.com/22855079/29648089-618610d8-88c7-11e7-9e1f-489c9ae7df24.PNG](https://user-images.githubusercontent.com/22855079/29648089-618610d8-88c7-11e7-9e1f-489c9ae7df24.PNG)
 2.
 
 ![default](https://user-images.githubusercontent.com/31262915/29647057-fe524bbc-88c1-11e7-9db9-9654fc5cac23.JPG)
