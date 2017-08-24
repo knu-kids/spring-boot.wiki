@@ -1,4 +1,10 @@
-# Issue 선택
+# Issue 선정
+
+1. 
+
 ![https://user-images.githubusercontent.com/22855079/29646481-ad829500-88be-11e7-8905-68a644da66f8.PNG](https://user-images.githubusercontent.com/22855079/29646481-ad829500-88be-11e7-8905-68a644da66f8.PNG)
+
+
+2.
 
 ![default](https://user-images.githubusercontent.com/31262915/29647057-fe524bbc-88c1-11e7-9db9-9654fc5cac23.JPG)
