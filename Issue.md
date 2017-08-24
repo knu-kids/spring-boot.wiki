@@ -39,7 +39,7 @@ bootJar {
 
 - spring-boot-docs/src/main/asciidoc/spring-boot-features.adoc
 
-"AutoconfigurationReportLoggingInitializer"
+> "AutoconfigurationReportLoggingInitializer"
 
 ```
 `org.springframework.boot.autoconfigure.logging.AutoConfigurationReportLoggingInitializer`.
@@ -63,7 +63,7 @@ org.springframework.boot.autoconfigure.condition.ConditionEvaluationReportAutoCo
 
 - spring-boot-autoconfigure/src/main/java/org/springframework/boot/autoconfigure/logging/AutoConfigurationReportLoggingInitializer.java
 
-"AutoconfigurationReportLoggingInitializer"
+> "AutoconfigurationReportLoggingInitializer"
 
 ```
 public class AutoConfigurationReportLoggingInitializer
@@ -186,7 +186,7 @@ public void onApplicationEvent(ApplicationEvent event) {
 		}
 ```
 
-"ConditionEclauationReport"
+> "ConditionEclauationReport"
 
 ```
 import org.springframework.boot.autoconfigure.condition.ConditionEvaluationReport;
@@ -210,13 +210,13 @@ this.report = ConditionEvaluationReport
 
 - spring-boot-autoconfigure/src/test/java/org/springframework/boot/autoconfigure/logging/AutoConfigurationReportLoggingInitializerTests.java
 
-"AutoconfigurationReportLoggingInitializer"
+> "AutoconfigurationReportLoggingInitializer"
 
 ```
 private AutoConfigurationReportLoggingInitializer initializer = new AutoConfigurationReportLoggingInitializer();
 ```
 
-"ConditionEvlauationReport"
+> "ConditionEvlauationReport"
 
 ```
 import org.springframework.boot.autoconfigure.condition.ConditionEvaluationReport;
