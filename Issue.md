@@ -5,7 +5,29 @@
 ![https://user-images.githubusercontent.com/22855079/29646481-ad829500-88be-11e7-8905-68a644da66f8.PNG](https://user-images.githubusercontent.com/22855079/29646481-ad829500-88be-11e7-8905-68a644da66f8.PNG)
 
 ![https://user-images.githubusercontent.com/22855079/29647243-38556cee-88c3-11e7-8bd4-d1b87939e635.PNG](https://user-images.githubusercontent.com/22855079/29647243-38556cee-88c3-11e7-8bd4-d1b87939e635.PNG)
+```
+buildscript {
+	dependencies {
+		classpath files(pluginClasspath.split(','))
+	}
+}
 
+apply plugin: 'org.springframework.boot'
+apply plugin: 'java'
+
+bootJar {
+	mainClass 'com.example.ExampleApplication'
+}
+
+// tag::launch-script-properties[]
+bootJar {
+	launchScript {
+		included = true
+		properties 'logFilename': 'example-app.log'
+	}
+}
+// end::launch-script-properties[]
+```
 2.
 
 ![default](https://user-images.githubusercontent.com/31262915/29647057-fe524bbc-88c1-11e7-9db9-9654fc5cac23.JPG)
