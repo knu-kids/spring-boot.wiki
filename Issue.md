@@ -34,3 +34,12 @@ bootJar {
 
 ![default](https://user-images.githubusercontent.com/31262915/29647881-691f5f4e-88c6-11e7-926d-59f2774a8def.JPG)
 
+```
+{@link ApplicationContextInitializer} that writes the {@link ConditionEvaluationReport}
+
+@author Andy Wilkinson
+
+public class AutoConfigurationReportLoggingInitializer
+		implements ApplicationContextInitializer<ConfigurableApplicationContext> 
+
+```
