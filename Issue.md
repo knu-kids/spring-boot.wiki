@@ -30,10 +30,29 @@ bootJar {
 ```
 ![https://user-images.githubusercontent.com/22855079/29648089-618610d8-88c7-11e7-9e1f-489c9ae7df24.PNG](https://user-images.githubusercontent.com/22855079/29648089-618610d8-88c7-11e7-9e1f-489c9ae7df24.PNG)
 
-## 2
+# 2
 
 ![default](https://user-images.githubusercontent.com/31262915/29647057-fe524bbc-88c1-11e7-9db9-9654fc5cac23.JPG)
 
+## Issue 분석 
+
+- 해당 'AutoConfigurationReportLoggingInitializer' 코드분석
+
+'''
+public class AutoConfigurationReportLoggingInitializer
+		implements ApplicationContextInitializer<ConfigurableApplicationContext> {
+
+'''
+**'autoconfigurationreporlogginginitializer'class가  'ApplicationContext' interface를 implement**
+
+- 'ConditionEvaluationReport' class 분석
+**ApplicationContext에서 오류가 생기면 'ConditionEvaluationReport'를 활용하여 DEBUG할 수 있고, 어떤 기능이 추가되었는지 확인할 수 있는 class**
+
+- 'ConditionEvaluationReport'를 활용하여 DEBUG 및 기능추가를 확인하는 'ApplicationContext' class를 implement하고 있는 'autoconfigurationreporlogginginitializer' class는 'autoconfigurationreporlogginginitializer'가 아닌 'ConditionEvaluationReportLoggingListener'로 Rename해야 함.
+
+
+
+## 해당 name이 포함된 소스코드
 
 ### spring-boot-features.adoc
 
