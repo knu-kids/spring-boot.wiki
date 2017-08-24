@@ -49,7 +49,7 @@ bootJar {
 
 - spring-boot-autoconfigure/src/main/resources/META-INF/spring.factories
 
-"AutoconfigurationReportLoggingInitializer"
+> "AutoconfigurationReportLoggingInitializer"
 
 ```
 org.springframework.boot.autoconfigure.logging.AutoConfigurationReportLoggingInitializer
