@@ -47,4 +47,11 @@ public class AutoConfigurationReportLoggingInitializer
 ```
 
 ## 3
+- ISSUE
+https://user-images.githubusercontent.com/31106330/29652727-bc139678-88e1-11e7-86ac-3df24dbbd34d.JPG
 
+- Path of Issue
+https://user-images.githubusercontent.com/31106330/29652720-b63dff9a-88e1-11e7-8639-9836f9fdd791.JPG
+
+- Issue 적용 가능 코드
+https://user-images.githubusercontent.com/31106330/29652723-b7c229b8-88e1-11e7-9c41-84c9492ce80f.JPG
