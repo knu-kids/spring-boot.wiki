@@ -38,11 +38,12 @@ bootJar {
 
 - 해당 'AutoConfigurationReportLoggingInitializer' 코드분석
 
-'''
+```
 public class AutoConfigurationReportLoggingInitializer
 		implements ApplicationContextInitializer<ConfigurableApplicationContext> {
 
-'''
+```
+
 **'autoconfigurationreporlogginginitializer'class가  'ApplicationContext' interface를 implement**
 
 - 'ConditionEvaluationReport' class 분석
