@@ -36,28 +36,34 @@ bootJar {
 
 ![default](https://user-images.githubusercontent.com/31262915/29647881-691f5f4e-88c6-11e7-926d-59f2774a8def.JPG)
 
-###spring-boot-features.adoc
+##spring-boot-features.adoc
 
 -spring-boot-docs/src/main/asciidoc/spring-boot-features.adoc
+
 "AutoconfigurationReportLoggingInitializer"
+
 '''
 `org.springframework.boot.autoconfigure.logging.AutoConfigurationReportLoggingInitializer`.
 '''
 
-###spring.factories
+##spring.factories
 
 -spring-boot-autoconfigure/src/main/resources/META-INF/spring.factories
+
 "AutoconfigurationReportLoggingInitializer"
+
 '''
 org.springframework.boot.autoconfigure.logging.AutoConfigurationReportLoggingInitializer
 '''
+
 '''
 org.springframework.boot.autoconfigure.condition.ConditionEvaluationReportAutoConfigurationImportListener
 '''
 
-###AutoConfigurationReportLoggingInitializer.java
+##AutoConfigurationReportLoggingInitializer.java
 
 "AutoconfigurationReportLoggingInitializer"
+
 '''
 public class AutoConfigurationReportLoggingInitializer
 		implements ApplicationContextInitializer<ConfigurableApplicationContext> {
@@ -154,6 +160,7 @@ public class AutoConfigurationReportLoggingInitializer
 
 }
 '''
+
 '''
 protected void onApplicationEvent(ApplicationEvent event) {
 		ConfigurableApplicationContext initializerApplicationContext = AutoConfigurationReportLoggingInitializer.this.applicationContext;
@@ -171,6 +178,7 @@ protected void onApplicationEvent(ApplicationEvent event) {
 		}
 	}
 '''
+
 '''
 public void onApplicationEvent(ApplicationEvent event) {
 			AutoConfigurationReportLoggingInitializer.this.onApplicationEvent(event);
@@ -178,37 +186,45 @@ public void onApplicationEvent(ApplicationEvent event) {
 '''
 
 "ConditionEclauationReport"
+
 '''
 import org.springframework.boot.autoconfigure.condition.ConditionEvaluationReport;
 '''
+
 '''
 private ConditionEvaluationReport report;
 '''
-'''
-this.report = ConditionEvaluationReport
-					.get(this.applicationContext.getBeanFactory());
-'''
+
 '''
 this.report = ConditionEvaluationReport
 					.get(this.applicationContext.getBeanFactory());
 '''
 
-###AutoConfigurationReportLoggingInitializerTests.java
+'''
+this.report = ConditionEvaluationReport
+					.get(this.applicationContext.getBeanFactory());
+'''
 
--spring-boot-autoconfigure/src/test/java/org/springframework/boot/autoconfigure/logging/AutoConfigurationReportLoggingInitializerTests.java
+##AutoConfigurationReportLoggingInitializerTests.java
+
+- spring-boot-autoconfigure/src/test/java/org/springframework/boot/autoconfigure/logging/AutoConfigurationReportLoggingInitializerTests.java
 
 "AutoconfigurationReportLoggingInitializer"
+
 '''
 private AutoConfigurationReportLoggingInitializer initializer = new AutoConfigurationReportLoggingInitializer();
 '''
 
 "ConditionEvlauationReport"
+
 '''
 import org.springframework.boot.autoconfigure.condition.ConditionEvaluationReport;
 '''
+
 '''
 ConditionEvaluationReport.get(context.getBeanFactory())
 '''
+
 '''
 assertThat(context.getBean(ConditionEvaluationReport.class)).isNotNull();
 '''
